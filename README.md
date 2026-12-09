@@ -1,79 +1,65 @@
 # Aether
 
-### A cross-platform web browser, designed around the native experience.
+### A cross-platform browser built around the native experience.
 
-Aether is an independently developed web browser intended to provide a cohesive browsing experience across desktop and mobile environments while preserving the distinct characteristics of each operating system.
+Aether is an independently developed browser for macOS and Android, designed to deliver a lightweight, privacy-focused browsing experience while respecting the design and capabilities of each platform.
 
-The project follows a platform-oriented development philosophy, recognising that a consistent product identity does not require identical implementations across different environments. Rather than imposing a universal interface or relying on a single underlying technology, Aether adopts platform-specific architectures, rendering engines, and interface conventions.
-
-This approach allows each edition to remain closely aligned with the ecosystem for which it is developed.
-
----
+Rather than forcing both platforms into the same implementation, Aether uses technologies suited to each ecosystem.
 
 ## Platform Architecture
 
-Aether maintains separate implementations for macOS and Android, each utilising technologies appropriate to its respective platform.
-
-| Platform | Browser Engine | Primary Technology |
-| :--- | :--- | :--- |
+| Platform | Browser Engine | Technology |
+|:---|:---|:---|
 | macOS | WebKit | Swift |
 | Android | Gecko | Native Android |
 
-### macOS
+Each edition is independently developed to follow its platform's native interface conventions, interaction patterns, and performance requirements.
 
-The macOS edition is developed using Swift and Apple's WebKit framework. Its implementation follows macOS interface conventions, prioritising native interaction patterns, system integration, and consistency with the broader Apple software ecosystem.
+## Benchmark Results — Aether 1.9.6 (Mac Version)
 
-### Android
+We tested Aether alongside Safari and Brave to compare blocking effectiveness, browser performance, and memory usage.
 
-The Android edition utilises the Gecko browser engine and is developed with an emphasis on Android's native interaction model and interface conventions. Its implementation is independently structured to accommodate the distinct requirements of the Android environment.
+| Benchmark | Safari | Brave | Aether |
+|:---|---:|---:|---:|
+| Turtlecute Ad Block Test | 63% | 62% | **98%** |
+| Super Ad Block Test | 69% | 70% | **97%** |
+| JetStream 3 | 154.23 | 164.49 | **168.54** |
+| Speedometer 3.1 | 19.30 | 24.30 | **19.70** |
+| Memory Usage | 2.21 GB | 2.09 GB | **1.01 GB** |
 
-Although both editions share the Aether identity, their underlying implementations are intentionally different.
+Aether achieved the highest JetStream 3 score in our comparison, alongside substantially lower visible process memory usage and stronger results in both ad-blocking tests.
 
----
+*Benchmarks were conducted on the same Mac. Memory figures represent visible browser processes in macOS Activity Monitor. Results may vary across hardware and configurations.*
 
 ## Development Philosophy
 
-Aether is guided by the principle that software should adapt to its operating environment rather than require the environment to accommodate it.
+Aether is built around a few simple principles:
 
-The project therefore places particular importance on:
-
-- **Platform Authenticity:** Respecting the established design languages, interaction patterns, and conventions of each operating system.
-- **Implementation Independence:** Selecting technologies and architectural approaches according to platform requirements rather than enforcing uniformity.
-- **Design Consistency:** Maintaining a recognisable product identity while allowing each edition to retain its own visual and functional characteristics.
-- **Performance Considerations:** Developing with attention to responsiveness, resource utilisation, and the practical limitations of the target hardware.
-
-These principles inform the development of both editions without prescribing an identical implementation across platforms.
-
----
+- **Native by design:** Respect the conventions of each operating system.
+- **Privacy by default:** Built-in protection without depending on extensions.
+- **Lightweight:** Keep resource usage and unnecessary overhead low.
+- **Platform independence:** Use the technologies that make the most sense for each environment.
 
 ## Downloads & Releases
 
-Official application builds, version information, and release announcements are published through GitHub Releases.
+Official builds, updates, and version information are available through GitHub Releases.
 
-**[View Available Releases](https://github.com/ninjacoder26/aether/releases/t))**
+**[Download Aether](https://github.com/ninjacoder26/aether/releases)**
 
-Each release provides the corresponding distribution files and relevant version information. Users should select the package intended for their operating system.
-
-For additional information about the project, visit the official website.
-
----
+**[Official Website](https://browseaether.vercel.app)**
 
 ## Project Information
 
 | Property | Details |
-| :--- | :--- |
+|:---|:---|
 | Project | Aether |
 | Category | Cross-platform web browser |
-| Supported Platforms | macOS and Android |
+| Platforms | macOS, Android |
 | macOS Engine | WebKit |
 | Android Engine | Gecko |
 | Development | Independent |
 
-**Official Website:** [Aether](https://browseaether.vercel.app)
-
-**Release Archive:** [GitHub Releases]([../../releases](https://github.com/ninjacoder26/aether/releases/t))
-
-**Licensing:** Refer to the repository's [LICENSE](LICENSE) file for applicable terms and conditions.
+**Licensing:** See the [LICENSE](LICENSE) file for applicable terms.
 
 ---
 
