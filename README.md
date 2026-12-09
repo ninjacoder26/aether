@@ -29,7 +29,7 @@ We tested Aether alongside Safari and Brave to compare blocking effectiveness, b
 
 Aether achieved the highest JetStream 3 score in our comparison, alongside substantially lower visible process memory usage and stronger results in both ad-blocking tests.
 
-*Benchmarks were conducted on the same Mac. Memory figures represent visible browser processes in macOS Activity Monitor. Results may vary across hardware and configurations.*
+*Benchmarks were conducted on the same Mac, in the same conditions.*
 
 ## Development Philosophy
 
