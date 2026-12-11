@@ -1,103 +1,180 @@
-# Aether Proprietary Source-Available License
+# Aether Restricted Use License (ARUL)
 
-Copyright © 2026 Aether. All rights reserved.
+**Version 1.1 — December 11, 2026**
 
-## 1. Preamble and Source Availability
+Copyright (c) 2026 Aether. All rights reserved.
 
-This Aether Proprietary Source-Available License ("License") governs the use of **Aether** and the proprietary source code owned or controlled by Aether.
+This license governs the access, use, reproduction, modification, distribution, and redistribution of Aether and its associated software, source code, binaries, documentation, assets, and other materials expressly distributed under this license (collectively, the "Software").
 
-Aether is a proprietary, source-available web browser. Making Aether's source code publicly visible or accessible (including on GitHub) is intended to support transparency, security auditing, research, education, code inspection, community review, bug reporting, and understanding how the browser works. **Aether is not open-source software.** Public visibility or accessibility of source code does not grant any rights beyond those expressly set forth in this License.
+By exercising any rights granted under this license, you agree to comply with its terms.
 
-## 2. Definitions
+## 1. Definitions
 
-* **"Aether"** means the Aether web browser software, official distributions, and related materials made available by the Aether project.
-* **"Aether Core"** means the proprietary software code, components, and materials owned or controlled by Aether that form the browser itself, including browser UI, browser application logic, Aether-specific architecture, Aether-specific services, Aether-specific integrations, proprietary features, proprietary modifications created by the Aether project, and other code owned by Aether. Aether Core excludes Third-Party Components governed by their own separate licenses.
-* **"Extension"** means an independent browser extension, plugin, theme, integration, productivity tool, accessibility tool, developer tool, script, automation tool, UI enhancement operating through supported extension mechanisms, or other independent functionality designed to work with Aether without modifying or redistributing Aether Core.
-* **"Third-Party Components"** means software libraries, engines, modules, or other components not owned by Aether, including **WebKit**.
+**1.1. Software:** Refers to the original Aether software and all materials expressly identified as being distributed under this license.
 
-## 3. License Grant
+**1.2. Original Software:** Refers to the Software in the form officially published or distributed by the Aether maintainers, without unauthorized modifications.
 
-Subject to the terms and conditions of this License and applicable third-party licenses, Aether grants you a non-exclusive, non-transferable, revocable (solely as provided in Section 12) license to:
+**1.3. Modified Version:** Refers to any version, adaptation, modification, extension, fork, port, or derivative work incorporating, containing, or based upon any substantial portion of the original Software.
 
-* Download, install, and run Aether for personal or commercial purposes, including internal business use of the official, unmodified Aether distribution;
-* Inspect and study publicly available Aether Core source code to understand how Aether operates, report bugs, or conduct good-faith security research in accordance with Section 10; and
-* Develop, use, and distribute independent Extensions in accordance with Section 5.
+**1.4. Distribution:** Includes publishing, sharing, transferring, transmitting, sublicensing, hosting, uploading, offering for download, or otherwise making copies or access to the Software available to third parties, whether publicly or privately, and whether for payment or free of charge.
 
-## 4. Restrictions on Aether Core
+**1.5. Written Authorization:** Refers to explicit, documented permission issued by the applicable copyright holder or an individual expressly authorized to grant such permission.
 
-Except as expressly permitted under this License or authorized in writing by Aether, you may **not**:
+## 2. Permissions Granted
 
-* Modify Aether Core or create derivative versions of Aether Core;
-* Distribute, publish, host, or make available modified versions of Aether Core, or redistribute Aether Core as your own product;
-* Sell, lease, rent, or sublicense Aether Core;
-* Copy substantial portions of Aether Core into another browser, application, or product;
-* Claim ownership of Aether Core or remove, obscure, or alter copyright, patent, trademark, or license notices on Aether Core where prohibited by law; or
-* Use Aether trademarks or branding in a manner that implies official endorsement, impersonation, or that an unauthorized modified browser is an official Aether release.
+Subject to the conditions of this license, permission is hereby granted, worldwide and without charge, to any individual or organization to:
 
-## 5. Extensions, Plugins, and Add-Ons
+- Download and obtain copies of the Software.
+- Install and use the Software for personal, educational, research, organizational, or commercial purposes.
+- Run and operate the Software without restriction, subject to applicable law.
+- Examine and study the Software and its source code.
+- Modify, adapt, customize, and extend the Software for personal or internal use.
+- Create and maintain private forks and derivative versions that are not distributed or made accessible to unauthorized third parties.
 
-Developers may create independent Extensions for Aether without needing permission to modify Aether Core, provided that such Extensions are implemented independently and do not involve unauthorized modification or redistribution of Aether Core.
+These permissions do not transfer ownership of the Software or grant any rights beyond those expressly stated in this license.
 
-* **Extension vs. Core:** Building functionality through an authorized extension or plugin mechanism is permitted under this License; altering Aether Core itself is not permitted without separate written authorization.
-* **Developer Ownership:** Developers who create independent Extensions retain ownership of their own original Extension code. Creating an Extension for Aether does not transfer ownership of that Extension to Aether, nor does an Extension become part of Aether Core merely because it works with or targets Aether.
-* **Extension Licensing:** Subject to applicable third-party rights, developers may distribute their independent Extensions—whether free, paid, open-source, proprietary, commercial, or non-commercial—under licenses of their own choosing.
+## 3. Redistribution of Original Software
 
-## 6. Core Modifications and Contributions
+You may redistribute complete, unmodified copies of the Original Software, subject to all of the following conditions:
 
-Developing independent Extensions is separate from modifying or contributing to Aether Core.
+- This license and all applicable copyright notices must accompany every redistributed copy.
+- No original copyright, attribution, or licensing notices may be removed, obscured, or altered.
+- The Software must not be misrepresented as independently developed or as an official release of another project.
+- No additional restrictions may be imposed that remove or diminish the permissions granted by this license.
+- The redistribution must not falsely imply endorsement, sponsorship, or affiliation with the Aether maintainers.
 
-* Any modification, improvement, replacement, or direct contribution to Aether Core requires separate prior written permission from Aether.
-* Any written permission granted for Aether Core development may be scoped or limited by developer, repository, branch, feature, file, version, time period, or specific contribution.
-* Public visibility of Aether's source code does not grant general permission to modify Aether Core, and submitting a pull request, issue, or patch does not by itself grant permission to modify or redistribute modified Aether Core.
+Redistribution of the Original Software does not grant permission to modify, relicense, or claim ownership of it.
 
-## 7. GitHub Repositories and Forks
+## 4. Modifications and Derivative Works
 
-Aether's source code may be hosted on GitHub. Technical capabilities provided by GitHub (such as viewing or forking a repository on the platform) are separate from the copyright permissions granted by this License.
+You are permitted to modify the Software and create derivative works for private or internal use.
 
-A GitHub fork or clone does not by itself grant permission under this License to modify Aether Core, redistribute modified Aether Core, publish unauthorized derivative versions, or commercially distribute modified Aether Core. All activities remain subject to this License and GitHub's applicable platform terms.
+However, without prior Written Authorization, you may not:
 
-## 8. Third-Party Components and WebKit
+- Publish, release, distribute, or otherwise make any Modified Version available to third parties.
+- Publish modified source code, modified binaries, compiled builds, or executable versions.
+- Create, publish, or distribute public forks or independently maintained variants.
+- Distribute Modified Versions through websites, source-code repositories, application stores, package managers, mirrors, download platforms, or any other distribution channel.
+- Incorporate Modified Versions into another product or software package for external distribution.
+- Offer Modified Versions through hosted services, public installations, remote access systems, or other publicly accessible infrastructure.
+- Present a Modified Version under a different name, brand, identity, or product description to circumvent these restrictions.
 
-Aether uses **WebKit** and may include other Third-Party Components. Aether does not claim ownership of WebKit or other Third-Party Components.
+These restrictions apply regardless of whether the Modified Version is distributed commercially, free of charge, privately, publicly, or as part of another product.
 
-* **WebKit:** WebKit remains governed by its own applicable upstream license(s) and copyright holders.
-* **Other Third-Party Software:** Other Third-Party Components remain governed by their respective licenses and copyright holders.
-* **No Relicensing:** Nothing in this License attempts to relicense WebKit or any other Third-Party Component, nor does this License diminish or remove rights granted under applicable third-party licenses. Any separate notice, attribution, or license text requirements of Third-Party Components continue to apply.
+## 5. Circumvention and Indirect Distribution
 
-## 9. Trademarks
+The restrictions in this license apply to direct and indirect distribution alike.
 
-This License does not grant any rights to use the name **Aether**, Aether logos, branding, or trademarks, except as strictly necessary to identify Aether in accurate, non-misleading factual statements (such as stating that an independent add-on is an "Extension for Aether") without implying sponsorship, affiliation, or official endorsement by Aether.
+You may not circumvent the restrictions in Section 4 by:
 
-## 10. Security Research and Reverse Engineering
+- Publishing a modified fork under a different repository, organization, account, or project name.
+- Renaming, rebranding, or substantially redesigning a Modified Version.
+- Distributing modified builds without their corresponding source code.
+- Distributing modified source code without its corresponding binaries.
+- Publishing patches, diffs, replacement files, scripts, build instructions, or collections of changes specifically intended to reconstruct or produce an unauthorized Modified Version.
+- Splitting a Modified Version into multiple packages, components, downloads, or repositories to avoid the restrictions.
+- Using another individual, organization, distributor, or intermediary to perform an activity prohibited by this license.
+- Making a Modified Version available through a third-party service or platform rather than directly distributing it.
+- Transferring modified copies to another party under the description of testing, evaluation, backup, or private collaboration when the transfer constitutes unauthorized distribution.
 
-* **Security Research:** Good-faith security research is permitted, including inspecting source code, analyzing behavior, identifying vulnerabilities, conducting reasonable security testing, and reporting security issues responsibly to ninjacoder26@gmail.com or through Aether's official security reporting channels. Good-faith security research does not authorize redistributing unauthorized modified versions of Aether Core.
-* **Reverse Engineering:** You may not reverse engineer, decompile, or disassemble Aether Core except to the extent that such restrictions are expressly prohibited by applicable law, or as otherwise permitted for good-faith security research under this Section. Any mandatory statutory rights granted by applicable law remain unaffected.
+The method, format, name, delivery mechanism, and commercial nature of an activity do not exempt it from these restrictions.
 
-## 11. Privacy
+Nothing in this section prohibits independently written software, unrelated integrations, or materials that do not incorporate or constitute derivative works of the Software.
 
-This License governs copyright and related permissions only and does not constitute a privacy policy or make representations regarding data collection or handling. Nothing in this License grants permission to access personal data, credentials, or confidential information without lawful authority and appropriate consent.
+## 6. Relicensing and Sublicensing
 
-## 12. Updates and Termination
+No individual or organization may independently relicense, sublicense, transfer, or grant additional redistribution rights to the Software or any Modified Version.
 
-* **Updates:** Future versions or releases of Aether may be distributed under updated license terms. Unless otherwise specified in a particular release or required by law, an update to this License does not retroactively revoke rights already validly acquired under the version of this License governing a copy of Aether you lawfully obtained.
-* **Termination:** Your rights under this License terminate automatically if you materially breach this License and fail to cure such breach (where curable) within a reasonable period after notice or as required by applicable law. Upon termination, you must cease all activities not authorized by this License or applicable law, including distribution or use of unauthorized modified code. Sections 2, 4 (as to prohibited acts), 5 (developer ownership of independent Extensions), 8, 9, 11, 12, 13, 14, 15, and 16 survive termination.
+In particular:
 
-## 13. Disclaimer of Warranty
+- The Software may not be distributed under another license without Written Authorization.
+- Modified Versions may not be assigned alternative licensing terms to circumvent this license.
+- No individual may claim authority to grant rights over the original Software that they do not possess.
+- Permission to distribute a Modified Version does not automatically include permission to relicense it.
+- Permission granted to one individual or organization may not be transferred to another party unless expressly authorized.
 
-TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, AETHER AND AETHER CORE ARE PROVIDED "AS IS" AND "AS AVAILABLE," WITHOUT WARRANTY OF ANY KIND, EXPRESS, IMPLIED, OR STATUTORY, INCLUDING ANY IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT. AETHER DOES NOT WARRANT THAT THE SOFTWARE WILL BE UNINTERRUPTED, ERROR-FREE, SECURE, OR FREE OF HARMFUL COMPONENTS.
+All licensing exceptions must be explicitly documented and must identify the specific permissions granted.
 
-## 14. Limitation of Liability
+## 7. Ownership and Attribution
 
-TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT WILL AETHER BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES, OR FOR ANY LOSS OF PROFITS, REVENUE, DATA, GOODWILL, OR BUSINESS INTERRUPTION, ARISING OUT OF OR RELATING TO THIS LICENSE OR THE USE OR INABILITY TO USE AETHER, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. TO THE EXTENT PERMITTED BY APPLICABLE LAW, AETHER'S AGGREGATE LIABILITY FOR ALL CLAIMS RELATING TO THIS LICENSE OR AETHER WILL NOT EXCEED THE AMOUNT YOU PAID (IF ANY) FOR AETHER.
+All copyright and intellectual property rights in the original Software remain with their respective copyright holders.
 
-## 15. No Sublicensing and Reservation of Rights
+This license does not transfer ownership, copyright, or any other intellectual property rights to users.
 
-You may not sublicense Aether Core or purport to grant third parties rights in Aether Core that you do not hold under this License. Independent Extension developers remain free to license their own independent Extension code under licenses of their choice.
+All original copyright notices, attribution statements, and licensing information must remain intact in permitted copies.
 
-All rights not expressly granted to you in this License are reserved by Aether. No rights are granted to Aether Core by implication, estoppel, or otherwise.
+Any independently created contributions remain the property of their respective authors, subject to the rights applicable to any underlying Aether material incorporated into them.
 
-## 16. Severability, Governing Law, and Contact
+Submitting contributions, modifications, suggestions, or feedback does not automatically transfer ownership of those materials to the Aether maintainers.
 
-* **Severability:** If any provision of this License is held to be invalid or unenforceable under applicable law, that provision will be enforced to the maximum extent permissible, and the remaining provisions of this License will remain in full force and effect.
-* **Governing Law:** To the extent permitted by applicable law, this License is governed by the laws of the jurisdiction in which the Aether copyright holder is domiciled, without regard to conflict-of-laws principles, except where mandatory local law requires otherwise.
-* **Contact:** For licensing inquiries, permission requests, or notices under this License, contact `ninjacoder26@gmail.com`.
+## 8. Trademarks and Branding
+
+This license does not grant permission to use the Aether name, logo, visual identity, or associated trademarks in a manner that implies official affiliation, endorsement, sponsorship, or authorization.
+
+Any use of Aether branding in connection with an independently published product or Modified Version requires separate Written Authorization.
+
+The distribution of an authorized Modified Version does not automatically grant trademark rights.
+
+## 9. Third-Party Components
+
+The Software may contain or depend upon third-party libraries, frameworks, tools, assets, or other materials distributed under separate licenses.
+
+Such components remain subject to their respective licenses and terms.
+
+Nothing in this license overrides, replaces, or restricts rights independently granted by the copyright holders of third-party components.
+
+This license applies only to materials for which the applicable copyright holder has the authority to grant the permissions and restrictions described herein.
+
+## 10. Termination
+
+Any rights granted under this license automatically terminate upon a material violation of its terms.
+
+Upon termination, the affected party must immediately cease activities that are no longer authorized, including unauthorized distribution or publication.
+
+The Aether maintainers may, at their discretion, reinstate terminated rights through explicit Written Authorization.
+
+Termination does not affect rights or obligations that accrued before termination, or provisions that by their nature are intended to survive termination.
+
+## 11. Disclaimer of Warranty
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NONINFRINGEMENT.
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE AUTHORS, COPYRIGHT HOLDERS, AND MAINTAINERS SHALL NOT BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE SOFTWARE OR ITS USE, DISTRIBUTION, OR INABILITY TO USE IT.
+
+## 12. Limitation of Liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE COPYRIGHT HOLDERS OR MAINTAINERS BE LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES, INCLUDING LOSS OF DATA, PROFITS, BUSINESS, OR GOODWILL, ARISING OUT OF THE USE OF OR INABILITY TO USE THE SOFTWARE.
+
+## 13. Changes to This License
+
+The Aether maintainers may publish revised versions of this license.
+
+Each distributed copy of the Software remains governed by the license version accompanying that copy, unless a separate written agreement expressly provides otherwise.
+
+A revised license does not automatically alter the terms governing previously distributed copies.
+
+## 14. General Provisions
+
+If any provision of this license is determined to be invalid or unenforceable, the remaining provisions shall continue to apply to the maximum extent permitted by applicable law.
+
+Failure to enforce any provision does not constitute a waiver of the right to enforce that provision subsequently.
+
+This license constitutes the terms governing the permissions granted herein, subject to any separate written agreement expressly entered into by the applicable rights holders.
+
+## 15. Permissions and Contact
+
+Requests for authorization to publish, redistribute, relicense, or commercially distribute Modified Versions must be submitted in writing.
+
+All requests must clearly identify the intended modifications, distribution method, project identity, and permissions being requested.
+
+**Licensing Contact:** ninjacoder26@gmail.com
+
+Written authorization must explicitly identify the individual or organization receiving permission and the scope of the rights granted.
+
+No authorization shall be implied through silence, informal discussion, public availability of the Software, or the existence of an unauthorized distribution.
+
+---
+
+**Aether Restricted Use License (ARUL) v1.1**
+
+Copyright (c) 2026 Aether. All rights reserved.
