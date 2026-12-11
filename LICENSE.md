@@ -1,180 +1,188 @@
-# Aether Restricted Use License (ARUL)
+# Aether Proprietary Software License (APSL)
 
-**Version 1.1 — December 11, 2026**
+**Version 1.2 — December 11, 2026**
 
-Copyright (c) 2026 Aether. All rights reserved.
+Copyright (c) 2026 Aether Project. All rights reserved.
 
-This license governs the access, use, reproduction, modification, distribution, and redistribution of Aether and its associated software, source code, binaries, documentation, assets, and other materials expressly distributed under this license (collectively, the "Software").
+This Proprietary Software License ("License") governs the downloading, installation, access, use, reproduction, modification, and distribution of Aether and its associated application binaries, software components, documentation, visual assets, branding, and other materials distributed by the Aether project (collectively, the "Software").
 
-By exercising any rights granted under this license, you agree to comply with its terms.
+By downloading, installing, accessing, or using the Software, you acknowledge that you have read and agree to the terms of this License.
 
-## 1. Definitions
+## 1. Ownership and Intellectual Property
 
-**1.1. Software:** Refers to the original Aether software and all materials expressly identified as being distributed under this license.
+The Software is proprietary software protected by applicable copyright, intellectual property, and other relevant laws.
 
-**1.2. Original Software:** Refers to the Software in the form officially published or distributed by the Aether maintainers, without unauthorized modifications.
+All rights, title, and interest in and to the original Software, including its source code, object code, architecture, proprietary implementation, application design, visual assets, documentation, and associated materials, remain with their respective copyright holders.
 
-**1.3. Modified Version:** Refers to any version, adaptation, modification, extension, fork, port, or derivative work incorporating, containing, or based upon any substantial portion of the original Software.
+The Software is licensed, not sold.
 
-**1.4. Distribution:** Includes publishing, sharing, transferring, transmitting, sublicensing, hosting, uploading, offering for download, or otherwise making copies or access to the Software available to third parties, whether publicly or privately, and whether for payment or free of charge.
+No ownership rights or intellectual property rights are transferred to users through downloading, installing, accessing, or using the Software.
 
-**1.5. Written Authorization:** Refers to explicit, documented permission issued by the applicable copyright holder or an individual expressly authorized to grant such permission.
+Unless expressly stated otherwise, all rights not explicitly granted under this License are reserved.
 
-## 2. Permissions Granted
+## 2. License Grant
 
-Subject to the conditions of this license, permission is hereby granted, worldwide and without charge, to any individual or organization to:
+Subject to compliance with this License, Aether grants users a limited, worldwide, non-exclusive, non-transferable, and royalty-free license to:
 
-- Download and obtain copies of the Software.
-- Install and use the Software for personal, educational, research, organizational, or commercial purposes.
-- Run and operate the Software without restriction, subject to applicable law.
-- Examine and study the Software and its source code.
-- Modify, adapt, customize, and extend the Software for personal or internal use.
-- Create and maintain private forks and derivative versions that are not distributed or made accessible to unauthorized third parties.
+- Download publicly released copies of the Software.
+- Install and operate the Software on compatible devices.
+- Use the Software for personal, educational, research, organizational, and commercial purposes.
+- Create reasonable backup copies for personal use.
+- Redistribute complete, unmodified official copies of the Software, provided that this License and all applicable notices accompany those copies.
 
-These permissions do not transfer ownership of the Software or grant any rights beyond those expressly stated in this license.
+The permissions granted under this section do not include ownership, source-code access, or unrestricted modification and redistribution rights.
 
-## 3. Redistribution of Original Software
+## 3. Restrictions on Modification and Derivative Works
 
-You may redistribute complete, unmodified copies of the Original Software, subject to all of the following conditions:
+Except where expressly authorized in writing by the Aether copyright holders, you may not:
 
-- This license and all applicable copyright notices must accompany every redistributed copy.
-- No original copyright, attribution, or licensing notices may be removed, obscured, or altered.
-- The Software must not be misrepresented as independently developed or as an official release of another project.
-- No additional restrictions may be imposed that remove or diminish the permissions granted by this license.
-- The redistribution must not falsely imply endorsement, sponsorship, or affiliation with the Aether maintainers.
+- Modify, alter, adapt, translate, or create derivative versions of the Software.
+- Create or publish modified builds, forks, ports, or alternative editions based on the Software.
+- Repackage, rebuild, or redistribute altered versions of the application binaries.
+- Incorporate substantial portions of the Software or its proprietary implementation into another product.
+- Remove, replace, obscure, or modify copyright notices, embedded identifiers, licensing information, or proprietary notices.
+- Distribute modified components, extracted application resources, or reconstructed portions of the Software.
+- Publish or otherwise make modified versions available through repositories, websites, application stores, package managers, mirrors, or other distribution channels.
 
-Redistribution of the Original Software does not grant permission to modify, relicense, or claim ownership of it.
+These restrictions apply regardless of whether the resulting product is distributed commercially, free of charge, publicly, or privately.
 
-## 4. Modifications and Derivative Works
+## 4. Reverse Engineering and Decompilation
 
-You are permitted to modify the Software and create derivative works for private or internal use.
+To the maximum extent permitted by applicable law, you may not:
 
-However, without prior Written Authorization, you may not:
+- Reverse engineer, decompile, disassemble, or otherwise attempt to derive the source code of the Software.
+- Analyze, reconstruct, or reproduce proprietary implementation details, internal algorithms, or software architecture through unauthorized technical means.
+- Extract or reconstruct proprietary source code, internal components, embedded resources, or implementation logic.
+- Circumvent software protections, technical restrictions, integrity checks, or other protective mechanisms.
+- Use decompilation, debugging, instrumentation, binary analysis, or similar techniques to reproduce or create unauthorized derivative versions of the Software.
+- Use information obtained through unauthorized reverse engineering to develop, produce, distribute, or commercialize a substantially similar implementation incorporating protected expression from Aether.
 
-- Publish, release, distribute, or otherwise make any Modified Version available to third parties.
-- Publish modified source code, modified binaries, compiled builds, or executable versions.
-- Create, publish, or distribute public forks or independently maintained variants.
-- Distribute Modified Versions through websites, source-code repositories, application stores, package managers, mirrors, download platforms, or any other distribution channel.
-- Incorporate Modified Versions into another product or software package for external distribution.
-- Offer Modified Versions through hosted services, public installations, remote access systems, or other publicly accessible infrastructure.
-- Present a Modified Version under a different name, brand, identity, or product description to circumvent these restrictions.
+Nothing in this section prohibits activities that cannot lawfully be restricted under applicable mandatory law, including legally protected interoperability, observation, study, testing, and security research exceptions.
 
-These restrictions apply regardless of whether the Modified Version is distributed commercially, free of charge, privately, publicly, or as part of another product.
+Where applicable law permits such activities, the information obtained must not be used beyond the purposes permitted by that law or to infringe the intellectual property rights of the applicable copyright holders.
 
-## 5. Circumvention and Indirect Distribution
+## 5. Redistribution and Publication
 
-The restrictions in this license apply to direct and indirect distribution alike.
+The redistribution of complete, unmodified official copies is permitted under Section 2.
 
-You may not circumvent the restrictions in Section 4 by:
+However, without prior written authorization, you may not:
 
-- Publishing a modified fork under a different repository, organization, account, or project name.
-- Renaming, rebranding, or substantially redesigning a Modified Version.
-- Distributing modified builds without their corresponding source code.
-- Distributing modified source code without its corresponding binaries.
-- Publishing patches, diffs, replacement files, scripts, build instructions, or collections of changes specifically intended to reconstruct or produce an unauthorized Modified Version.
-- Splitting a Modified Version into multiple packages, components, downloads, or repositories to avoid the restrictions.
-- Using another individual, organization, distributor, or intermediary to perform an activity prohibited by this license.
-- Making a Modified Version available through a third-party service or platform rather than directly distributing it.
-- Transferring modified copies to another party under the description of testing, evaluation, backup, or private collaboration when the transfer constitutes unauthorized distribution.
+- Publish or distribute modified versions of Aether.
+- Distribute modified application installers, executables, binaries, or packages.
+- Publish modified source code or reconstructed implementations derived from protected Aether materials.
+- Operate public mirrors or distribution services offering unauthorized modified versions.
+- Incorporate modified Aether components into products or services offered to third parties.
+- Offer modified versions through hosted services, remote access systems, or other publicly accessible infrastructure.
 
-The method, format, name, delivery mechanism, and commercial nature of an activity do not exempt it from these restrictions.
+The restrictions apply to direct and indirect distribution, including distribution through intermediaries, third-party services, alternative repositories, or independently named products.
 
-Nothing in this section prohibits independently written software, unrelated integrations, or materials that do not incorporate or constitute derivative works of the Software.
+## 6. Forking, Rebranding, and Circumvention
 
-## 6. Relicensing and Sublicensing
+No individual or organization may circumvent the restrictions of this License by:
 
-No individual or organization may independently relicense, sublicense, transfer, or grant additional redistribution rights to the Software or any Modified Version.
+- Renaming or rebranding Aether.
+- Publishing an alternative project identity based on unauthorized modifications.
+- Changing application icons, interface elements, package identifiers, or other identifying characteristics to disguise an unauthorized derivative.
+- Splitting modified components across multiple repositories or packages.
+- Distributing patches, replacement files, scripts, or build instructions specifically intended to reconstruct an unauthorized modified version.
+- Using another person, organization, or distributor to perform activities prohibited by this License.
+
+Changing the name, appearance, distribution method, or ownership of a repository does not remove the restrictions applicable to protected Aether materials.
+
+This section does not claim ownership over independently created software merely because it provides similar functionality or interoperates with Aether.
+
+## 7. Relicensing and Sublicensing
+
+No rights are granted to independently relicense, sublicense, transfer, or otherwise grant additional distribution permissions over the original Software.
 
 In particular:
 
-- The Software may not be distributed under another license without Written Authorization.
-- Modified Versions may not be assigned alternative licensing terms to circumvent this license.
-- No individual may claim authority to grant rights over the original Software that they do not possess.
-- Permission to distribute a Modified Version does not automatically include permission to relicense it.
-- Permission granted to one individual or organization may not be transferred to another party unless expressly authorized.
+- Aether may not be distributed under another license without written authorization.
+- Modified versions may not be assigned alternative licensing terms to circumvent this License.
+- No recipient may grant redistribution rights that exceed the permissions originally granted to them.
+- Permission to publish a modified version does not automatically grant permission to relicense it.
+- Authorization granted to one party is not transferable unless explicitly stated in the authorization.
 
-All licensing exceptions must be explicitly documented and must identify the specific permissions granted.
-
-## 7. Ownership and Attribution
-
-All copyright and intellectual property rights in the original Software remain with their respective copyright holders.
-
-This license does not transfer ownership, copyright, or any other intellectual property rights to users.
-
-All original copyright notices, attribution statements, and licensing information must remain intact in permitted copies.
-
-Any independently created contributions remain the property of their respective authors, subject to the rights applicable to any underlying Aether material incorporated into them.
-
-Submitting contributions, modifications, suggestions, or feedback does not automatically transfer ownership of those materials to the Aether maintainers.
+Any exception must be documented in writing and must clearly identify the scope of the permissions granted.
 
 ## 8. Trademarks and Branding
 
-This license does not grant permission to use the Aether name, logo, visual identity, or associated trademarks in a manner that implies official affiliation, endorsement, sponsorship, or authorization.
+The Aether name, logo, visual identity, and associated branding are reserved for the Aether project and their respective rights holders.
 
-Any use of Aether branding in connection with an independently published product or Modified Version requires separate Written Authorization.
+This License does not grant trademark or branding rights.
 
-The distribution of an authorized Modified Version does not automatically grant trademark rights.
+You may not use Aether branding in a manner that falsely implies official affiliation, endorsement, sponsorship, or authorization.
 
-## 9. Third-Party Components
+The publication of an authorized derivative version does not automatically grant permission to use Aether trademarks or branding.
 
-The Software may contain or depend upon third-party libraries, frameworks, tools, assets, or other materials distributed under separate licenses.
+## 9. Third-Party Software and Components
 
-Such components remain subject to their respective licenses and terms.
+The Software may incorporate or depend upon third-party libraries, frameworks, services, assets, or other components.
 
-Nothing in this license overrides, replaces, or restricts rights independently granted by the copyright holders of third-party components.
+Such components remain subject to their respective copyright holders and licensing terms.
 
-This license applies only to materials for which the applicable copyright holder has the authority to grant the permissions and restrictions described herein.
+This License does not override, replace, or restrict rights independently granted under applicable third-party licenses.
 
-## 10. Termination
+Where third-party licensing terms grant permissions that conflict with restrictions in this License, the applicable third-party terms govern those components to the extent of the conflict.
 
-Any rights granted under this license automatically terminate upon a material violation of its terms.
+## 10. Updates and Availability
 
-Upon termination, the affected party must immediately cease activities that are no longer authorized, including unauthorized distribution or publication.
+Aether may be updated, modified, discontinued, or withdrawn at the discretion of its maintainers.
 
-The Aether maintainers may, at their discretion, reinstate terminated rights through explicit Written Authorization.
+The Aether project does not guarantee the continued availability of any particular version, feature, service, or distribution channel.
 
-Termination does not affect rights or obligations that accrued before termination, or provisions that by their nature are intended to survive termination.
+Updates and additional components distributed with the Software are subject to this License unless accompanied by separate licensing terms.
 
-## 11. Disclaimer of Warranty
+## 11. Termination
+
+The permissions granted under this License automatically terminate upon a material violation of its terms, subject to any applicable mandatory legal requirements.
+
+Upon termination, you must cease activities that are no longer authorized, including unauthorized use, modification, and distribution.
+
+The applicable copyright holders may reinstate permissions through explicit written authorization.
+
+Termination does not affect provisions that by their nature are intended to survive termination.
+
+## 12. Disclaimer of Warranty
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NONINFRINGEMENT.
 
-TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE AUTHORS, COPYRIGHT HOLDERS, AND MAINTAINERS SHALL NOT BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE SOFTWARE OR ITS USE, DISTRIBUTION, OR INABILITY TO USE IT.
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE COPYRIGHT HOLDERS AND MAINTAINERS SHALL NOT BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE SOFTWARE OR ITS USE, DISTRIBUTION, OR INABILITY TO USE IT.
 
-## 12. Limitation of Liability
+## 13. Limitation of Liability
 
 TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE COPYRIGHT HOLDERS OR MAINTAINERS BE LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES, INCLUDING LOSS OF DATA, PROFITS, BUSINESS, OR GOODWILL, ARISING OUT OF THE USE OF OR INABILITY TO USE THE SOFTWARE.
 
-## 13. Changes to This License
+## 14. Changes to This License
 
-The Aether maintainers may publish revised versions of this license.
+The Aether maintainers may publish revised versions of this License.
 
-Each distributed copy of the Software remains governed by the license version accompanying that copy, unless a separate written agreement expressly provides otherwise.
+Each release of the Software remains governed by the licensing terms accompanying that release, unless a separate written agreement expressly provides otherwise.
 
-A revised license does not automatically alter the terms governing previously distributed copies.
+A revised version of this License does not automatically alter the terms governing previously distributed copies.
 
-## 14. General Provisions
+## 15. General Provisions
 
-If any provision of this license is determined to be invalid or unenforceable, the remaining provisions shall continue to apply to the maximum extent permitted by applicable law.
+If any provision of this License is determined to be invalid or unenforceable, the remaining provisions shall continue to apply to the maximum extent permitted by applicable law.
 
 Failure to enforce any provision does not constitute a waiver of the right to enforce that provision subsequently.
 
-This license constitutes the terms governing the permissions granted herein, subject to any separate written agreement expressly entered into by the applicable rights holders.
+This License constitutes the terms governing the permissions granted herein, subject to any separate written agreement expressly entered into by the applicable rights holders.
 
-## 15. Permissions and Contact
+## 16. Permissions and Licensing Contact
 
-Requests for authorization to publish, redistribute, relicense, or commercially distribute Modified Versions must be submitted in writing.
+Requests for authorization to modify, publish, redistribute, relicense, or commercially distribute derivative versions of Aether must be submitted in writing.
 
-All requests must clearly identify the intended modifications, distribution method, project identity, and permissions being requested.
+Requests should identify the intended modifications, distribution method, project identity, and specific permissions being requested.
 
 **Licensing Contact:** ninjacoder26@gmail.com
 
-Written authorization must explicitly identify the individual or organization receiving permission and the scope of the rights granted.
+Written authorization must explicitly identify the recipient and the scope of the rights granted.
 
-No authorization shall be implied through silence, informal discussion, public availability of the Software, or the existence of an unauthorized distribution.
+No authorization shall be implied through silence, informal discussion, or the public availability of the Software.
 
 ---
 
-**Aether Restricted Use License (ARUL) v1.1**
+**Aether Proprietary Software License (APSL) v1.2**
 
-Copyright (c) 2026 Aether. All rights reserved.
+Copyright (c) 2026 Aether Project. All rights reserved.
