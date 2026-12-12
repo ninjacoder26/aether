@@ -153,7 +153,7 @@ Continued use of Aether following the publication of an updated policy constitut
 
 Aether is an independently developed software project.
 
-Information concerning the project's ownership, licensing, and applicable legal terms is available in the repository's `LICENSE.md` file.
+Information concerning the project's ownership, licensing, and applicable legal terms is available in the repository's `/PRIVACYPOLICY.MD` file.
 
 For questions or concerns regarding this Privacy Policy, please contact the development team through the official repository:
 
