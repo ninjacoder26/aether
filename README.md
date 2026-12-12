@@ -43,7 +43,7 @@ Aether is built around a few simple principles:
 
 ## Privacy & Data Handling
 
-Aether does not collect or transmit personal browsing data to its developers. Your browsing activity stays on your device.
+Aether **does not** collect or transmit personal browsing data to its developers. Your browsing activity stays on your device.
 
 Translation and AI features are processed entirely on-device, without sending your content to external AI services or servers.
 
