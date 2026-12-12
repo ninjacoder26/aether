@@ -2,18 +2,19 @@
 
 ### A cross-platform browser built around the native experience.
 
-Aether is an independently developed browser for macOS and Android, designed to deliver a lightweight, privacy-focused browsing experience while respecting the design and capabilities of each platform.
+Aether is an independently developed browser for macOS, Windows, and Android, designed to deliver a lightweight, privacy-focused browsing experience while respecting the design and capabilities of each platform.
 
-Rather than forcing both platforms into the same implementation, Aether uses technologies suited to each ecosystem.
+Rather than forcing every platform into the same implementation, Aether uses technologies suited to each ecosystem.
 
 ## Platform Architecture
 
 | Platform | Browser Engine | Technology |
 |:---|:---|:---|
 | macOS | WebKit | Swift |
+| Windows | Gecko | Native Windows |
 | Android | Gecko | Native Android |
 
-Each edition is independently developed to follow its platform's native interface conventions, interaction patterns, and performance requirements.
+Each edition is independently developed to follow its platform's interface conventions, interaction patterns, and performance requirements.
 
 ## Benchmark Results — Aether 1.9.6 (Mac Version)
 
@@ -29,18 +30,20 @@ We tested Aether alongside Safari and Brave to compare blocking effectiveness, b
 
 Aether achieved the highest JetStream 3 score in our comparison, alongside substantially lower visible process memory usage and stronger results in both ad-blocking tests.
 
-*Benchmarks were conducted on the same Mac, in the same conditions.*
+*Benchmarks were conducted on the same Mac, under the same conditions.*
 
 ## Development Philosophy
 
 Aether is built around a few simple principles:
 
-- **Native by design:** Respect the conventions of each operating system.
+- **Native by design:** Respect the conventions and capabilities of each operating system.
 - **Privacy by default:** Built-in protection without depending on extensions.
 - **Lightweight:** Keep resource usage and unnecessary overhead low.
 - **Platform independence:** Use the technologies that make the most sense for each environment.
 
 ## Downloads & Releases
+
+Aether is currently in **Public Alpha**. All three platform editions are under active development, and features, performance, and compatibility may continue to evolve.
 
 Official builds, updates, and version information are available through GitHub Releases.
 
@@ -54,10 +57,12 @@ Official builds, updates, and version information are available through GitHub R
 |:---|:---|
 | Project | Aether |
 | Category | Cross-platform web browser |
-| Platforms | macOS, Android |
+| Platforms | macOS, Windows, Android |
 | macOS Engine | WebKit |
+| Windows Engine | Gecko |
 | Android Engine | Gecko |
 | Development | Independent |
+| Release Stage | Public Alpha |
 
 **Licensing:** See the [LICENSE](LICENSE) file for applicable terms.
 
