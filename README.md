@@ -1,3 +1,4 @@
+
 # Aether
 
 ### A cross-platform browser built around the native experience.
@@ -43,11 +44,11 @@ Aether is built around a few simple principles:
 
 ## Privacy & Data Handling
 
-Aether **does not** collect or transmit personal browsing data to its developers. Your browsing activity stays on your device.
+Privacy is a fundamental part of how Aether is designed.
 
-Translation and AI features are processed entirely on-device, without sending your content to external AI services or servers.
+Aether is built around local data storage, on-device processing, and minimal data collection.
 
-Privacy isn't an optional feature in Aether. It's a principle behind how the browser is built.
+For complete information about our data handling practices, third-party services, and privacy commitments, please read our [Privacy Policy](PRIVACYPOLICY.md).
 
 ## Downloads & Releases
 
