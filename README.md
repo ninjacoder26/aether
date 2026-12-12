@@ -41,6 +41,14 @@ Aether is built around a few simple principles:
 - **Lightweight:** Keep resource usage and unnecessary overhead low.
 - **Platform independence:** Use the technologies that make the most sense for each environment.
 
+## Privacy & Data Handling
+
+Aether does not collect or transmit personal browsing data to its developers. Your browsing activity stays on your device.
+
+Translation and AI features are processed entirely on-device, without sending your content to external AI services or servers.
+
+Privacy isn't an optional feature in Aether. It's a principle behind how the browser is built.
+
 ## Downloads & Releases
 
 Aether is currently in **Public Alpha**. All three platform editions are under active development, and features, performance, and compatibility may continue to evolve.
@@ -50,6 +58,16 @@ Official builds, updates, and version information are available through GitHub R
 **[Download Aether](https://github.com/ninjacoder26/aether/releases)**
 
 **[Official Website](https://browseaether.vercel.app)**
+
+## A Note to Our Users
+
+Aether is still growing, and we know there's room for improvement. We're sorry if you encounter any inconvenience while using it.
+
+As an early-stage project, some websites or web applications may not work perfectly, customization options are currently limited, and certain features may still be incomplete. You might also notice occasional visual inconsistencies, unexpected behaviour, or differences between platforms.
+
+We're continuously working to make Aether more compatible, polished, and reliable.
+
+Thank you for giving Aether a try and being part of its journey. Your patience and feedback genuinely help us make it better.
 
 ## Project Information
 
