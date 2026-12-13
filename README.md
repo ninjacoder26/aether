@@ -46,10 +46,9 @@ Aether is built around a few simple principles:
 
 Privacy is a fundamental part of how Aether is designed.
 
-Aether is built around local data storage, on-device processing, and minimal data collection.
+Aether is still under active development, with individual platforms at different stages of maturity. While privacy remains a priority, Aether cannot guarantee absolute protection against websites, trackers, or other third parties.
 
-For complete information about our data handling practices, third-party services, and privacy commitments, please read our [Privacy Policy](PRIVACYPOLICY.md).
-
+For complete information about our data handling practices and privacy commitments, please read our [Privacy Policy](PRIVACYPOLICY.md).
 ## Downloads & Releases
 
 Aether is currently in **Public Alpha**. All three platform editions are under active development, and features, performance, and compatibility may continue to evolve.
